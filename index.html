@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Business Nexus Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- 🔷 TOPBAR (FULL WIDTH) -->
+
+
+ <div class="topbar">
+
+  <!-- LEFT: LOGO -->
+  <div class="top-left">
+    <i class="fas fa-briefcase"></i>
+    <span class="brand">Business Nexus</span>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="top-right">
+
+    <div class="nav-links">
+      <span><i class="fa-solid fa-message"></i> Messages</span>
+      <span><i class="fa-solid fa-bell"></i> Notifications</span>
+      <span><i class="fa-solid fa-circle-user"></i> Profile</span>
+      <span><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</span>
+    </div>
+
+    <div class="user">
+  <div class="avatar-wrapper">
+    <div class="avatar">Z</div>
+    <span class="online-dot"></span>
+  </div>
+  <span>Ziaullah</span>
+</div>
+
+  </div>
+</div>
+
+
+
+<!-- 🔷 SIDEBAR -->
+<div class="sidebar">
+  
+
+  <ul class="menu">
+    <li class="active"><i class="fas fa-home"></i> Dashboard</li>
+    <li><i class="fas fa-rocket"></i> My Startup</li>
+    <li><i class="fas fa-search"></i> Find Investors</li>
+    <li><i class="fas fa-envelope"></i> Messages</li>
+    <li><i class="fas fa-bell"></i> Notifications</li>
+    <li><i class="fas fa-file-alt"></i> Documents</li>
+  </ul>
+
+  <div class="setting">
+    <h5>SETTINGS</h5>
+    <li><i class="fa-solid fa-gear"></i>Settings</li>
+    <li><i class="fa-regular fa-circle-question"></i>Help & Support</li>
+  </div>
+
+  <div class="support">
+    <p>Need assistance?</p>
+    <h3>Contact Support</h3>
+    <a href="">support@buisnessnexus.com</a>
+</div>
+</div>
+
+<!-- 🔷 MAIN CONTENT -->
+<div class="main">
+  <div class="content">
+
+    <!-- header -->
+    <div class="header-row">
+      <div>
+        <h2>Welcome, Zia-ullah</h2>
+        <p>Here's what's happening with your startup today</p>
+      </div>
+      <button class="primary-btn">⮈  Find Investors</button>
+    </div>
+
+    <!-- cards -->
+    <div class="cards">
+      <div class="card">
+        <i class="fas fa-bell icon blue"></i>
+        <div><h4>Pending Requests</h4><p>2</p></div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-users icon green"></i>
+        <div><h4>Total Connections</h4><p>12</p></div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-calendar icon yellow"></i>
+        <div><h4>Upcoming Meetings</h4><p>2</p></div>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-chart-line icon lightgreen"></i>
+        <div><h4>Profile Views</h4><p>20</p></div>
+      </div>
+    </div>
+
+    <!-- calendar -->
+    <div class="section">
+      <h3>Your Meeting Calendar</h3>
+      <br><hr>
+      <div class="calendar-box">
+        <div id="calendar"></div>
+      </div>
+    </div>
+
+    <!-- meetings -->
+    <div class="section">
+      <div class="meeting-header">
+        <button class="primary-btn small">Schedule Meeting</button>
+      </div>
+
+      <div class="meeting-list">
+        <p><strong>Confirmed Meetings</strong></p>
+        <p>Meeting scheduled on Thu Mar 05 2026</p>
+        <p>Meeting scheduled on Mon Mar 09 2026</p>
+      </div>
+    </div>
+
+    <!-- video -->
+    <div class="section">
+      <h3><i class="fas fa-video"></i> Video Call</h3>
+      <br><hr><br>
+      <p class="section-desc">Start or join a video meeting with your connections.</p>
+
+      <div class="btn-group">
+        <button class="primary-btn">Start Call</button>
+        <button class="primary-btn">Join Call</button>
+      </div>
+    </div>
+
+    <!-- document -->
+    <div class="section">
+      <h3><i class="fas fa-file-alt"></i> Document Chamber</h3>
+      <br><hr><br>
+      <p class="section-desc">Upload and share documents securely.</p>
+
+      <div class="center-btn">
+        <button class="primary-btn">Upload Document</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
